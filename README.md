@@ -194,8 +194,9 @@ My name is a Software Developer
 ```
 Notice something important: JavaScript can display text, numbers and the result of calculations.
 
-## 4. Variables in JavaScript ##
+## 5. Variables in JavaScript ##
 A variable is a container used to store information.
+
 Imagine a studnet record:
 * Student name
 * Student age
@@ -213,9 +214,9 @@ const course = "Software Engineering";
 
 Let's understand each one.
 
-Keyword             Meaning
-`var`               Older way of declaring variable
-`let`               Declares a variable whose value can change
-`const`             Declares a variable that cannot be reassigned
+Keyword                  Meaning
+* `var`               * Older way of declaring variable
+* `let`               * Declares a variable whose value can change
+* `const`             * Declares a variable that cannot be reassigned
 
 My recommendation: use `const` by default and `let` when you need to reassign a variable. We'll mostly avoid `var`.
