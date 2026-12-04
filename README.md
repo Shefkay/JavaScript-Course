@@ -135,16 +135,17 @@ It handles:
 **2. Node.js (Backend)**
 Node.js allows JavaScript to run outside the browser, particularly on servers.
 It handles:
-*User registration.
-*Login systems.
+* User registration.
+* Login systems.
 * Database operations.
 * API development.
-*Business logic.
-*File processing.
+* Business logic.
+* File processing.
 
 This means you can use JavaScript to build both frontend and backend applicatins.
 
 ## 4. Your first JavaScript code ##
-Before installing anything, let's use your Chrome browser.
+Before installing anything, let's use your Chrome browser
+
 **Step 1: Open the JavaScript console.**
 
