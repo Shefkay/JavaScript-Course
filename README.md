@@ -167,12 +167,29 @@ Before installing anything, let's use your Chrome browser
 Now type:
 ```JavaScript
 console.log("Hello World");
-
 ```
 Press Enter.
+
 Expected result:
 ```Plain text
 Hello World
 ```
 
-Congratulationa!
+Congratulationa! You've executed your first JavaScript instruction.
+
+**Understanding console.log()
+`console.log()` is used to display information in the browser console.
+
+Example:
+```JavaScript
+console.log("My name is a Software Developer");
+console.log(100);
+console.log(20 + 30);
+```
+Output:
+```Plain text
+My name is a Software Developer
+100
+50
+```
+Notice 
