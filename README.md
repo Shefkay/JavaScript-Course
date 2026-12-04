@@ -177,7 +177,7 @@ Hello World
 
 Congratulationa! You've executed your first JavaScript instruction.
 
-**Understanding console.log()
+**Understanding console.log()**
 `console.log()` is used to display information in the browser console.
 
 Example:
@@ -192,4 +192,30 @@ My name is a Software Developer
 100
 50
 ```
-Notice 
+Notice something important: JavaScript can display text, numbers and the result of calculations.
+
+## 4. Variables in JavaScript ##
+A variable is a container used to store information.
+Imagine a studnet record:
+* Student name
+* Student age
+* Course
+* School
+
+We can store these details using JavaScript variables.
+There are three ways to declare variable:
+
+``` JavaScript
+var name = "John";
+let age = 25;
+const course = "Software Engineering";
+```
+
+Let's understand each one.
+
+Keyword             Meaning
+`var`               Older way of declaring variable
+`let`               Declares a variable whose value can change
+`const`             Declares a variable that cannot be reassigned
+
+My recommendation: use `const` by default and `let` when you need to reassign a variable. We'll mostly avoid `var`.
