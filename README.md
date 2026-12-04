@@ -4,11 +4,11 @@ I'll be your software engineering instructor throughout this journey. We'll appr
 My goal is to take you from knowing little or nothing about JavaScript to being able to build, understand, debug, and deploy real-world web applications.
 
 **One important rule:** We won't just learn syntax and move on. Every important concept will have:
--1. A simple explanation.
--2. Practical code examples.
--3. Exercises for you to solve.
--4. A real-world application.
--5. A connection to the project we're building.
+- 1. A simple explanation.
+- 2. Practical code examples.
+- 3. Exercises for you to solve.
+- 4. A real-world application.
+- 5. A connection to the project we're building.
 
 ## 1. Your JavaScript learning roadmap ##
 We'll divide the training into five stages.
@@ -106,9 +106,9 @@ Advanced
 
 Our main project will be the Student Management System, which we'll develop from a simple frontend application into a full-stack application with a real backend and database.
 
-# 3. Lesson 1: Introduction to JavaScript #
+## 3. Lesson 1: Introduction to JavaScript ##
 
-## What is JavaScript ##
+# What is JavaScript #
 JavaScript is a programming language used to make websites interactive and dynamic.
 
 Think of the three major frontend technologies this way:
