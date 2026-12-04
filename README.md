@@ -166,3 +166,13 @@ Before installing anything, let's use your Chrome browser
 
 Now type:
 ```JavaScript
+console.log("Hello World");
+
+```
+Press Enter.
+Expected result:
+```Plain text
+Hello World
+```
+
+Congratulationa!
