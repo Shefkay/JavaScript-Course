@@ -4,11 +4,11 @@ I'll be your software engineering instructor throughout this journey. We'll appr
 My goal is to take you from knowing little or nothing about JavaScript to being able to build, understand, debug, and deploy real-world web applications.
 
 **One important rule:** We won't just learn syntax and move on. Every important concept will have:
-- 1. A simple explanation.
-- 2. Practical code examples.
-- 3. Exercises for you to solve.
-- 4. A real-world application.
-- 5. A connection to the project we're building.
+1. A simple explanation.
+2. Practical code examples.
+3. Exercises for you to solve.
+4. A real-world application.
+5. A connection to the project we're building.
 
 ## 1. Your JavaScript learning roadmap ##
 We'll divide the training into five stages.
@@ -159,4 +159,10 @@ This means you can use JavaScript to build both frontend and backend applicatins
 Before installing anything, let's use your Chrome browser
 
 **Step 1: Open the JavaScript console.**
+1. Open Google Chrome.
+2. Press `F12` on your keyboard.
+3. Click the console tab.
+4. You will see a place where you can type JavaScript.
 
+Now type:
+```JavaScript
