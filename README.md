@@ -85,20 +85,23 @@ Beginner
 *Technologies: HTML, CSS, JavaScript.*
 
 **Project 2: Student Management System**
+
 Intermediate
 - Register students.
 - Edit student information.
 - Manage student records.
 - Search and filter students.
+
 *Technologies: JavaScript, Node.js, Express, database.*
 
 **Project 3: Learning Management System**
+
 Advanced
--Student and instructor accounts.
--Course management.
--Student enrollment.
--Assignments and submissions.
--Authentication and dashboards.
+- Student and instructor accounts.
+- Course management.
+- Student enrollment.
+- Assignments and submissions.
+- Authentication and dashboards.
 *Technologies: JavaScript, Node.js, Express, database.*
 
 Our main project will be the Student Management System, which we'll develop from a simple frontend application into a full-stack application with a real backend and database.
@@ -110,10 +113,10 @@ JavaScript is a programming language used to make websites interactive and dynam
 
 Think of the three major frontend technologies this way:
 
-Technology              Responsibility
-HTML                    Structure of a website
-CSS                     Appearance and design
-JavaScript              Behaviour and functionality
+- Technology              - Responsibility
+- HTML                    - Structure of a website
+- CSS                     - Appearance and design
+- JavaScript              - Behaviour and functionality
 
 For example, imagine a website with a button that says "Click Me".
 - HTML create the button.
@@ -124,16 +127,20 @@ For example, imagine a website with a button that says "Click Me".
 JavaScript runs in two major environment:
 
 **1. Brower (Frontend)**
+
 JavaScript runs inside browsers such as Chrome, Firefox and Edge.
+
 It handles:
-*Button clikes.
-*Form submissions.
-*Animations.
-*Interactive dashboards.
-*Communicating with backend APIs.
+* Button clikes.
+* Form submissions.
+* Animations.
+* Interactive dashboards.
+* Communicating with backend APIs.
 
 **2. Node.js (Backend)**
+
 Node.js allows JavaScript to run outside the browser, particularly on servers.
+
 It handles:
 * User registration.
 * Login systems.
