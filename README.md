@@ -16,26 +16,26 @@ We'll divide the training into five stages.
 Start here
 
 Learn the language before using it to build applications.
--What JavaScript is and how it works
--Variables: let, const, var
--Data types and operators
--Strings and numbers
--Conditions: if, else, switch
--Loops: for, while
--Functions and scope
--Arrays and objects
--Array methods: map, filter, find, forEach
--Error handling
+- What JavaScript is and how it works
+- Variables: let, const, var
+- Data types and operators
+- Strings and numbers
+- Conditions: if, else, switch
+- Loops: for, while
+- Functions and scope
+- Arrays and objects
+- Array methods: map, filter, find, forEach
+- Error handling
 - ES6+ features
 
 ### Stage 2 – Frontend JavaScript ###
 Make websites interactive and dynamic.
 - DOM manipulation
--Selecting HTML elements
--Events and event listeners
--Form validation
--Creating and deleting HTML elements
--JavaScript with HTML and CSS
+- Selecting HTML elements
+- Events and event listeners
+- Form validation
+- Creating and deleting HTML elements
+- JavaScript with HTML and CSS
 - Local Storage and Session Storage
 - JSON
 - Fetch API
@@ -43,24 +43,24 @@ Make websites interactive and dynamic.
 
 ### Stage 3 – Backend JavaScript ###
 Build the server side of applications.
--Introduction to Node.js
--npm and packages
--Modules and imports
--Express.js
--HTTP methods and status codes
--REST APIs
--Middleware
--Routing and controllers
--Authentication and authorization
--Password hashing
+- Introduction to Node.js
+- npm and packages
+- Modules and imports
+- Express.js
+- HTTP methods and status codes
+- REST APIs
+- Middleware
+- Routing and controllers
+- Authentication and authorization
+- Password hashing
 - Error handling
 
 ### Stage 4 – Databases and full-stack development ###
--Database fundamentals
--MongoDB or PostgreSQL
--CRUD operations
--Connecting Node.js to a database
--Frontend-to-backend communication
+- Database fundamentals
+- MongoDB or PostgreSQL
+- CRUD operations
+- Connecting Node.js to a database
+- Frontend-to-backend communication
 - User registration and login
 - JWT authentication
 - Security and validation
@@ -68,20 +68,23 @@ Build the server side of applications.
 ### Stage 5 – Real-world development and deployment ###
 - Git and GitHub
 - Environment variables
--Testing and debugging
--Deployment
--Hosting frontend and backend
--Production best practices
--Building a professional portfolio
+- Testing and debugging
+- Deployment
+- Hosting frontend and backend
+- Production best practices
+- Building a professional portfolio
 
 ## 2. Projects we will build ##
 We will learn by building applications that solve actual problems.
+
 **Project 1: Task Manager**
+
 Beginner
 - Add, edit and delete tasks.
 - Mark tasks as completed.
 - Save tasks in Local Storage.
 - Filter and search tasks.
+
 *Technologies: HTML, CSS, JavaScript.*
 
 **Project 2: Student Management System**
@@ -102,13 +105,14 @@ Advanced
 - Student enrollment.
 - Assignments and submissions.
 - Authentication and dashboards.
+
 *Technologies: JavaScript, Node.js, Express, database.*
 
 Our main project will be the Student Management System, which we'll develop from a simple frontend application into a full-stack application with a real backend and database.
 
 ## 3. Lesson 1: Introduction to JavaScript ##
 
-# What is JavaScript #
+### What is JavaScript ###
 JavaScript is a programming language used to make websites interactive and dynamic.
 
 Think of the three major frontend technologies this way:
@@ -123,7 +127,7 @@ For example, imagine a website with a button that says "Click Me".
 - CSS makes it beautiful.
 - JavaScript makes something happen when someone clikcs it.
 
-## Where does JavaScript run? ##
+### Where does JavaScript run? ###
 JavaScript runs in two major environment:
 
 **1. Brower (Frontend)**
