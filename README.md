@@ -1,78 +1,78 @@
-### Complete JavaScript Trainng: Frontend to Backend ###
+# Complete JavaScript Trainng: Frontend to Backend #
 I'll be your software engineering instructor throughout this journey. We'll approach this as a professional software development training programme, not just a series of JavaScript tutorials.
 
 My goal is to take you from knowing little or nothing about JavaScript to being able to build, understand, debug, and deploy real-world web applications.
 
-** One important rule: ** We won't just learn syntax and move on. Every important concept will have:
-- 1. A simple explanation.
-- 2. Practical code examples.
-- 3. Exercises for you to solve.
-- 4. A real-world application.
-- 5. A connection to the project we're building.
+**One important rule:** We won't just learn syntax and move on. Every important concept will have:
+-1. A simple explanation.
+-2. Practical code examples.
+-3. Exercises for you to solve.
+-4. A real-world application.
+-5. A connection to the project we're building.
 
 ## 1. Your JavaScript learning roadmap ##
 We'll divide the training into five stages.
-# Stage 1 – JavaScript fundamentals #
+### Stage 1 – JavaScript fundamentals ###
 Start here
 
 Learn the language before using it to build applications.
-- What JavaScript is and how it works
-- Variables: let, const, var
-- Data types and operators
-- Strings and numbers
-- Conditions: if, else, switch
-- Loops: for, while
-- Functions and scope
-- Arrays and objects
-- Array methods: map, filter, find, forEach
-- Error handling
+-What JavaScript is and how it works
+-Variables: let, const, var
+-Data types and operators
+-Strings and numbers
+-Conditions: if, else, switch
+-Loops: for, while
+-Functions and scope
+-Arrays and objects
+-Array methods: map, filter, find, forEach
+-Error handling
 - ES6+ features
 
-# Stage 2 – Frontend JavaScript #
+### Stage 2 – Frontend JavaScript ###
 Make websites interactive and dynamic.
 - DOM manipulation
-- Selecting HTML elements
-- Events and event listeners
-- Form validation
-- Creating and deleting HTML elements
-- JavaScript with HTML and CSS
+-Selecting HTML elements
+-Events and event listeners
+-Form validation
+-Creating and deleting HTML elements
+-JavaScript with HTML and CSS
 - Local Storage and Session Storage
 - JSON
 - Fetch API
 - Promises and async/await
 
-# Stage 3 – Backend JavaScript #
+### Stage 3 – Backend JavaScript ###
 Build the server side of applications.
-- Introduction to Node.js
-- npm and packages
-- Modules and imports
-- Express.js
-- HTTP methods and status codes
-- REST APIs
-- Middleware
-- Routing and controllers
-- Authentication and authorization
-- Password hashing
+-Introduction to Node.js
+-npm and packages
+-Modules and imports
+-Express.js
+-HTTP methods and status codes
+-REST APIs
+-Middleware
+-Routing and controllers
+-Authentication and authorization
+-Password hashing
 - Error handling
 
-# Stage 4 – Databases and full-stack development #
-- Database fundamentals
-- MongoDB or PostgreSQL
-- CRUD operations
-- Connecting Node.js to a database
-- Frontend-to-backend communication
+### Stage 4 – Databases and full-stack development ###
+-Database fundamentals
+-MongoDB or PostgreSQL
+-CRUD operations
+-Connecting Node.js to a database
+-Frontend-to-backend communication
 - User registration and login
 - JWT authentication
 - Security and validation
 
-# Stage 5 – Real-world development and deployment #
+### Stage 5 – Real-world development and deployment ###
 - Git and GitHub
 - Environment variables
-- Testing and debugging
-- Deployment
-- Hosting frontend and backend
-- Production best practices
-- Building a professional portfolio
+-Testing and debugging
+-Deployment
+-Hosting frontend and backend
+-Production best practices
+-Building a professional portfolio
 
 ## 2. Projects we will build ##
 We will learn by building applications that solve actual problems.
@@ -94,16 +94,16 @@ Intermediate
 
 **Project 3: Learning Management System**
 Advanced
-- Student and instructor accounts.
-- Course management.
-- Student enrollment.
-- Assignments and submissions.
-- Authentication and dashboards.
+-Student and instructor accounts.
+-Course management.
+-Student enrollment.
+-Assignments and submissions.
+-Authentication and dashboards.
 *Technologies: JavaScript, Node.js, Express, database.*
 
 Our main project will be the Student Management System, which we'll develop from a simple frontend application into a full-stack application with a real backend and database.
 
-### Introduction to JavaScript ###
+# 3. Lesson 1: Introduction to JavaScript #
 
 ## What is JavaScript ##
 JavaScript is a programming language used to make websites interactive and dynamic.
@@ -123,14 +123,28 @@ For example, imagine a website with a button that says "Click Me".
 ## Where does JavaScript run? ##
 JavaScript runs in two major environment:
 
-** 1. Brower (Frontend) **
+**1. Brower (Frontend)**
 JavaScript runs inside browsers such as Chrome, Firefox and Edge.
 It handles:
-* Button clikes.
-* Form submissions.
-* Animations.
-* Interactive dashboards.
-* Communicating with backend APIs.
+*Button clikes.
+*Form submissions.
+*Animations.
+*Interactive dashboards.
+*Communicating with backend APIs.
 
-** 2. Node.js (Backend) **
+**2. Node.js (Backend)**
+Node.js allows JavaScript to run outside the browser, particularly on servers.
+It handles:
+*User registration.
+*Login systems.
+* Database operations.
+* API development.
+*Business logic.
+*File processing.
+
+This means you can use JavaScript to build both frontend and backend applicatins.
+
+## 4. Your first JavaScript code ##
+Before installing anything, let's use your Chrome browser.
+**Step 1: Open the JavaScript console.**
 
