@@ -245,12 +245,19 @@ This produces an error because a `const` variable cannot be reassigned.
 JavaScript has different types of data.
 
 **Data type**    **Example**
+
 String          `"John"`
+
 Number          `25`, `50.5`
+
 Boolean         `true`, `false`
+
 Undefined       `undefined`
+
 Null             `null`
+
 Object            `{name: "John"}`
+
 Array             `["John", "Peter"]`
 
 Example:
@@ -267,4 +274,5 @@ console.log(typeof skills);
 ```
 
 The `typeof` operator tells us the type of a value.
+
 Notice that arrays return `"object"` when using `typeof`. We'll learn why later.
