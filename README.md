@@ -229,4 +229,42 @@ console.log(studentName);
 ```
 Output:
 ``` Plain text
-Peter```
+Peter
+```
+Why did it display Peter? Because we changed the values stored in `studentName`.
+
+Now try:
+```JavaScript
+const country = 'Nigeria';
+country = 'Ghana';
+console.log(country);
+```
+This produces an error because a `const` variable cannot be reassigned.
+
+## 6. JavaScript data types ##
+JavaScript has different types of data.
+
+**Data type**    **Example**
+String          `"John"`
+Number          `25`, `50.5`
+Boolean         `true`, `false`
+Undefined       `undefined`
+Null             `null`
+Object            `{name: "John"}`
+Array             `["John", "Peter"]`
+
+Example:
+```JavaScript
+const name = "John";
+const age = 25;
+const isStudent = true;
+const skills  = ["HTML", "CSS", "JavaScript"];
+
+console.log(typeof name);
+console.log(typeof age);
+console.log(typeof isStudent);
+console.log(typeof skills);
+```
+
+The `typeof` operator tells us the type of a value.
+Notice that arrays return `"object"` when using `typeof`. We'll learn why later.
