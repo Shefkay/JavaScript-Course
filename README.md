@@ -214,9 +214,19 @@ const course = "Software Engineering";
 
 Let's understand each one.
 
-Keyword                  Meaning
-* `var`               * Older way of declaring variable
-* `let`               * Declares a variable whose value can change
-* `const`             * Declares a variable that cannot be reassigned
+Keyword        :          Meaning
+* `var`        :      * Older way of declaring variable
+* `let`        :       * Declares a variable whose value can change
+* `const`      :      * Declares a variable that cannot be reassigned
 
 My recommendation: use `const` by default and `let` when you need to reassign a variable. We'll mostly avoid `var`.
+
+Examples:
+```JavaScript
+let studentName = 'John';
+studentName = 'Peter';
+console.log(studentName);
+```
+Output:
+``` Plain text
+Peter```
