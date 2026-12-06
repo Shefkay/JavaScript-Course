@@ -276,3 +276,47 @@ console.log(typeof skills);
 The `typeof` operator tells us the type of a value.
 
 Notice that arrays return `"object"` when using `typeof`. We'll learn why later.
+
+
+## 7. Practical exercise - Your first assignment ##
+Now I want you to write some code yourself. Don't just copy my examples.
+
+Imagine you're developing a student registration system.
+
+Create the following variables:
+```JavaScript
+const studentName = "Your Name";
+let studentAge = 20;
+const studentCourse = "Software Engineering";
+let isRegistered = true;
+```
+Now display them using `console.log()`.
+
+Your output should look something like this:
+```Plain text
+Student Name: Your Name
+Age: 20
+Course: Software Engineering
+Registered: true
+```
+**Additional challenge**
+1. Change the student's age to 22.
+2. Change the registration status to `false`.
+3. Display the updated information.
+4. Use `typeof` to check the data type of each variable.
+
+## 8. Prepare your development environment ##
+
+We'll eventually need:
+- **Visual Studio Code:** Our code editor
+- **Google Chrome:** For testing frontend applications.
+- **Node.js:** For running JavaScript on the backend.
+- **Git and GitHub:** For version control and storing projects.
+
+You can get them here:
+
+* [Download Visual Studio Code](https://code.visualstudio.com/download)
+* [Download Node.js](https://nodejs.org/en/download)
+* [Download Git](https://git-scm.com/install/windows)
+
+We'll configure everything together when we reach that stage.
